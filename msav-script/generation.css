@@ -1,0 +1,257 @@
+.generation {
+  padding-block: 56px 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+.generation-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 26px;
+}
+
+.generation-heading h2 {
+  font-size: 32px;
+}
+
+.generation-heading p {
+  max-width: 390px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.generation-featured,
+.generation-clips {
+  display: grid;
+  gap: 14px;
+}
+
+.generation-featured {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.generation-featured a,
+.generation-case,
+.generation-clip {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+}
+
+.generation-featured a {
+  display: grid;
+  align-content: start;
+  padding: 6px;
+  color: var(--heading-accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.generation-featured a:hover {
+  background: var(--band);
+  border-color: var(--palette-blue);
+}
+
+.generation-featured img,
+.generation-clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border-radius: 7px;
+  background: #192735;
+  object-fit: contain;
+}
+
+.generation-featured span {
+  padding: 8px 8px 5px;
+}
+
+.generation-group {
+  margin-top: 38px;
+}
+
+.generation-group h3 {
+  font-size: 22px;
+}
+
+.generation-description,
+.generation-status {
+  margin-block: 7px 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.generation-cases {
+  display: grid;
+  gap: 9px;
+}
+
+.generation-case > summary {
+  padding: 13px 17px;
+  color: var(--heading-accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.generation-case[open] {
+  border-color: var(--palette-blue);
+  background: var(--band);
+}
+
+.generation-panel {
+  padding: 15px;
+  border-top: 1px solid var(--line);
+}
+
+.generation-meta {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.generation-brief {
+  margin-bottom: 13px;
+  font-size: 13px;
+}
+
+.generation-brief summary {
+  width: fit-content;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.generation-brief p {
+  margin-top: 6px;
+  white-space: pre-line;
+}
+
+.generation-clips {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+#controlled .generation-clips {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.generation-clip {
+  min-width: 0;
+  padding: 8px;
+}
+
+.generation-clip > p {
+  margin: 1px 3px 7px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.generation-clip--ssrs {
+  border-color: var(--palette-sage);
+}
+
+.generation-tools,
+.generation-links,
+.generation-resources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 13px;
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.generation-tools {
+  margin-bottom: 14px;
+}
+
+.generation-links {
+  justify-content: space-between;
+  margin: 8px 3px 1px;
+}
+
+.generation-links a,
+.generation-resources a,
+.generation-tools button {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.generation-links button,
+.generation-tools button {
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--accent);
+}
+
+.generation-links button:hover,
+.generation-tools button:hover {
+  background: var(--soft);
+}
+
+.generation-status,
+.generation-resources {
+  margin-top: 16px;
+}
+
+@media (max-width: 800px) {
+  .generation-heading {
+    display: block;
+  }
+
+  .generation-heading p {
+    margin-top: 10px;
+  }
+
+  .generation-clips {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .topnav .nav-links a[href="#examples"],
+  .topnav .nav-links a[href="#access"] {
+    display: inline;
+  }
+
+  .topnav .nav-links a[href="#overview"],
+  .topnav .nav-links a[href="#citation"] {
+    display: none;
+  }
+
+  .generation {
+    padding-block: 32px;
+  }
+
+  .generation-heading h2 {
+    font-size: 26px;
+  }
+
+  .generation-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .generation-clips,
+  #controlled .generation-clips {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .topnav .nav-inner {
+    gap: 8px;
+  }
+
+  .topnav .brand {
+    font-size: 16px;
+  }
+
+  .topnav .nav-links {
+    gap: 8px;
+    font-size: 10px;
+  }
+}

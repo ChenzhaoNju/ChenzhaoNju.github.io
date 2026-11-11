@@ -1,30 +1,21 @@
-# SSRS · MSAV-Script-100K
+# MSAV-Script-100K website
 
-Project page for **Structured Stateful Relational Scripts with a High-Quality Dataset for Multi-Shot Audio-Visual Video Generation**.
+这是可独立部署的静态网站，包含 HTML、CSS、JavaScript、图片、字体、5 条演示视频及对应 SSRS caption。
 
-**Website:** https://chenzhaonju.github.io/msav-script/
+## 部署
 
-**Dataset:** https://huggingface.co/datasets/shenlehan/MSAV-Script-100K
+将本目录内的 index.html、style.css、app.js 和 assets/ 原样上传到目标网站目录，保留文件名与相对目录结构。入口为 index.html，可部署到网站根目录或子目录。无需 npm 安装、构建、后端服务或 ChatGPT Sites 配置。
 
-Authors: Chen Zhao*, Lehan Shen*, Qilong Huang, Hongyu Li, Zhuoliang Kang, Xiaoming Wei, Jian Yang, and Ying Tai†. Nanjing University and Meituan. * Equal contribution; † corresponding author.
+## 本地预览
 
-## Contents
+在本目录执行 `python -m http.server 8000`，浏览器打开 http://localhost:8000/。也可直接打开 index.html；正式部署建议使用 HTTPS，以支持浏览器的复制 BibTeX 功能。
 
-- The supplied manuscript PDF and two extracted manuscript figures.
-- Five selected multi-model examples (SSRS SFT, LTX-2.3, ShotStream, and JavisGPT).
-- Five matched Dense SFT / SSRS SFT examples.
-- Thirty MP4 videos with their original encoded video and audio, plus exact generation prompts. Only MP4 container metadata was moved to the front for faster playback; no audio or video transcoding was performed.
-- A conceptual, interactive three-shot representation example adapted from Figure 4.
-- Tables 1–3 reproduced from the supplied manuscript.
+## 文件
 
-`media-manifest.json` records hashes, sizes, durations, and stream metadata. `cases.json` maps each example to its media and generation prompt.
+- index.html：页面内容及 SSRS caption
+- style.css：布局、配色与字体样式
+- app.js：导航状态与 BibTeX 复制
+- assets/：图片、图标、字体与字体许可文件
+- assets/samples/：5 条 MP4 视频、封面、TXT caption 及 annotations.json
 
-The qualitative cases are selected illustrations, not random samples or estimates of full-set performance. The interactive diagram is an illustrative representation example, not a generated output. Quantitative results and dataset statistics are reported as given in the manuscript. No conference acceptance or public training-code release is asserted.
-
-## Maintenance
-
-This is a buildless static website. Edit `index.html`, `styles.css`, `site.js`, and `cases.json`; commit to `main`. The existing repository's GitHub Pages deployment serves the `msav-script/` directory.
-
-The BibTeX entry deliberately omits a venue, year, and arXiv identifier until definitive publication metadata are available.
-
-The design uses an original implementation, drawing organizational inspiration from academic project pages such as [Nerfies](https://nerfies.github.io/).
+页面所需的展示资源均已包含在本包内。Dataset 和 Code 按钮链接到同一个 Hugging Face 数据集页面；Paper 链接到 arXiv，这些外部链接需要联网访问。
