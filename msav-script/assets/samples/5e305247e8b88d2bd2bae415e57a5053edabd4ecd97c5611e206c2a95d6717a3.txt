@@ -1,0 +1,77 @@
+【Global Visual】
+【Scene and Space】Bright, natural outdoor setting with a rustic brick and clay stove, a wooden cutting board, and a woven bamboo tray, surrounded by slatted wooden fence, vibrant green foliage, orange flowers, and pink flowers.
+【Visual Style】Rustic, serene, step-by-step culinary preparation.
+【Global Lighting and Color】Bright, natural daylight casting a warm, inviting glow; highlights vibrant orange vegetable, dark wood, green foliage, orange flowers, pink flowers, and green banana leaf.
+【Visual Atmosphere】Calm, inviting atmosphere.
+
+【Global Audio】
+【overall_soundscape】Continuous, low-frequency ambient hiss and rumble suggestive of a burning fire or steam; sharp, percussive foley sound of metal cleaver striking wooden cutting board.
+【non_diegetic_music】Gentle, melodic piano composition.
+【global_auditory_atmosphere】Calm auditory atmosphere.
+
+【Visual Entity Registry】
+[Object A] Rustic outdoor stove constructed from brick and clay with two black pots on supports.
+[Object B] Vibrant orange, fleshy vegetable chopped into small, uniform cubes.
+[Object C] Large, rectangular metal cleaver.
+[Object D] Well-worn, round wooden cutting board.
+[Object E] Ceramic vase adorned with a grape design.
+[Object F] Pink ceramic pot.
+[Object G] Large, green banana leaf.
+[Object H] Woven bamboo tray.
+[Object I] Cluster of ripe, dark-spotted bananas.
+[Object J] Small Doraemon figurine.
+[Subject A] Person's hands preparing food.
+[Object K] Slatted wooden fence.
+[Object L] Vibrant green foliage dotted with orange flowers.
+[Object M] Lush green foliage with small pink flowers.
+
+【Audio Identity Registry】
+[Voiceprint A] Gentle, melodic piano composition.
+
+【Audio Entity Registry】
+[Music 1] Gentle, melodic piano composition.
+[Ambience 1] Continuous, low-frequency ambient hiss and rumble, suggestive of a burning fire or steam.
+[SFX 1] Sharp, percussive foley sound of the metal cleaver striking the wooden cutting board.
+
+【Shot Sequence】
+【Shot 1｜0.0-1.0s】
+【Transition】opens with
+【Shot Size】medium shot
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】Bright, natural daylight illuminates the scene.
+【Frame Details】Rustic outdoor stove constructed from brick and clay with two black pots on supports; left pot actively emitting visible steam; background of slatted wooden fence and vibrant green foliage dotted with orange flowers.
+【In-shot Visual Entity States and Changes】[Object A]: Two black pots rest on supports; left pot actively emitting visible steam.
+【In-shot Audio Event States and Changes】[Music 1], [Ambience 1]: Gentle, melodic piano composition begins playing; continuous, low-frequency ambient hiss and rumble is audible.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+【Source】(scene sound field) Ambient hiss and rumble [Ambience 1] is audible.
+
+【Shot 2｜1.0-7.0s】
+【Transition】shifts to
+【Shot Size】close-up shot
+【View Angle】slightly high, top-down
+【Camera Movement】static
+【Local Lighting and Visual Style】Bright, natural lighting emphasizes the vivid orange hue of the vegetable against the dark wood.
+【Frame Details】Person's hands hold a vibrant orange, fleshy vegetable steady on a well-worn, round wooden cutting board; large, rectangular metal cleaver actively chops the vegetable into small, uniform cubes; slightly blurred background reveals a ceramic vase adorned with a grape design and a pink ceramic pot.
+【In-shot Visual Entity States and Changes】[Subject A], [Object B], [Object D], [Object C]: Hands hold vegetable steady on cutting board; cleaver actively chops vegetable into small, uniform cubes.
+【In-shot Audio Event States and Changes】[Music 1], [SFX 1]: Gentle piano melody continues to play seamlessly; sharp, percussive foley sound of metal cleaver striking wooden cutting board rings out with each downward chop.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+【Source】【Synchronization】(chopping) Metal cleaver [Object C] striking wooden cutting board [Object D] produces [SFX 1].
+
+【Shot 3｜7.0-8.0s】
+【Transition】changes to
+【Shot Size】close-up shot
+【View Angle】slightly high, top-down
+【Camera Movement】static
+【Local Lighting and Visual Style】Natural daylight continues to cast a warm, inviting glow over the scene.
+【Frame Details】Person's hands transfer freshly cut orange vegetable cubes from wooden cutting board to large, green banana leaf; leaf rests inside woven bamboo tray; cluster of ripe, dark-spotted bananas sits to left of leaf; background displays lush green foliage with small pink flowers; small Doraemon figurine visible in bottom right corner.
+【In-shot Visual Entity States and Changes】[Subject A], [Object B], [Object D], [Object G], [Object H], [Object I], [Object J]: Hands transfer orange vegetable cubes from cutting board to banana leaf; leaf rests inside bamboo tray; bananas sit to left; Doraemon figurine visible in bottom right.
+【In-shot Audio Event States and Changes】[Music 1]: Gentle piano composition plays continuously through the end of the video.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Global Audiovisual Event Sequence】
+【Main Event Flow】E1: [Shot 1] Video opens with a static, eye-level medium shot of a rustic outdoor stove with steaming pots; piano music begins and ambient hiss is audible. → E2: [Shot 2] Perspective shifts to a static, top-down close-up of hands chopping an orange vegetable with a cleaver; piano continues and cleaver sounds occur. → E3: [Shot 3] Scene changes to a static, top-down close-up of hands placing chopped vegetable cubes onto a banana leaf in a bamboo tray; piano continues.
+【Cross-shot】E1, E2, E3, [Shot 3]: Piano music [Music 1] continues across shots [Shot 1], [Shot 2], and s3.

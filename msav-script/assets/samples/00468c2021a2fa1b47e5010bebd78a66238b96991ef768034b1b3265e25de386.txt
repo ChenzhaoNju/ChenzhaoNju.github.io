@@ -1,0 +1,82 @@
+【Global Visual】
+【Scene and Space】A pottery shop with wooden shelving units displaying pottery bowls, a table with large white vase-like pottery pieces, and a wooden wall background.
+【Visual Style】Cinematic with shallow depth of field in close-ups and medium shots, transitioning to deep depth of field in a medium shot revealing the room context.
+【Global Lighting and Color】Soft, natural lighting casting gentle shadows, originating from the left side of the frame in some shots.
+【Visual Atmosphere】Quiet, contemplative, serene, melancholic.
+
+【Global Audio】
+【overall_soundscape】A continuous melancholic piano melody serves as the auditory backdrop.
+【non_diegetic_music】A slow, melancholic piano melody playing softly in the background.
+【global_auditory_atmosphere】Serene and melancholic.
+
+【Visual Entity Registry】
+[Subject A] A young man with short, dark, side-parted hair, wearing a small hoop earring in his left ear, a tan suit jacket, a grey plaid vest, a white collared shirt, and a white pocket square.
+[Object A] A folded, grey, ribbed cloth.
+[Object B] A silver flip phone.
+[Object C] A dark green plaid shopping bag.
+[Object D] Various pottery bowls on wooden shelving units.
+[Object E] Several large, white, vase-like pottery pieces on a table.
+
+【Audio Identity Registry】
+[Voiceprint A] Clear, male voice.
+
+【Audio Entity Registry】
+[Music 1] A slow, melancholic piano melody.
+[SFX 1] A soft, breathy chuckle.
+[SFX 2] A distinct, sharp mechanical buzzing and vibrating sound.
+[Voice 1] spoken speech | uses [Voiceprint A] | transcript: “이정이냐?” | A clear, male voice asking a question.
+
+【Shot Sequence】
+【Shot 1｜0.0-1.0s】
+【Transition】None specified
+【Shot Size】close-up
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】Soft, natural lighting casts gentle shadows. Shallow depth of field.
+【Frame Details】A person's hands holding a folded, grey, ribbed cloth. The individual wears a tan suit jacket featuring a white shirt cuff with a black stripe, with a green plaid garment strap visible beneath. The background consists of a softly blurred wooden wall.
+【In-shot Visual Entity States and Changes】[Object A]: Hands holding the grey ribbed cloth.
+【In-shot Audio Event States and Changes】[Music 1]: The slow, melancholic piano melody begins playing.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Shot 2｜1.0-4.8s】
+【Transition】None specified
+【Shot Size】medium close-up
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】Soft, natural lighting originates from the left side of the frame. Shallow depth of field.
+【Frame Details】A young man stands in front of a wooden shelving unit displaying various pottery bowls, softly blurred. He has short, dark, side-parted hair and wears a small hoop earring in his left ear. His attire consists of a tan suit jacket layered over a grey plaid vest, a white collared shirt, and a white pocket square.
+【In-shot Visual Entity States and Changes】[Subject A]: Initially looks down with a subtle, gentle smile. As the shot progresses, continues looking down, his smile subtly fades.
+【In-shot Audio Event States and Changes】[SFX 1]: A soft, breathy chuckle is audible.; [Music 1]: The melancholic piano melody continues to play.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Shot 3｜4.8-7.0s】
+【Transition】None specified
+【Shot Size】medium
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】Deep depth of field.
+【Frame Details】The young man stands in front of the wooden shelving unit, which is now in sharp focus, displaying numerous pottery bowls. In the foreground, a table holds several large, white, vase-like pottery pieces, alongside a dark green plaid shopping bag resting on the surface. The man holds the grey ribbed cloth in his left hand, positioned on the right side of the frame. His right hand brings a silver flip phone to his right ear.
+【In-shot Visual Entity States and Changes】[Subject A], [Object A], [Object B]: The man holds the grey ribbed cloth in his left hand and brings a silver flip phone to his right ear.
+【In-shot Audio Event States and Changes】[SFX 2]: A distinct, sharp mechanical buzzing and vibrating sound rings out.; [Music 1]: The piano melody continues to play.
+【Intra-shot Audiovisual Event Relations】
+【Source】【Synchronization】(brings phone to ear) The silver flip phone [Object B] produces the sharp mechanical buzzing and vibrating sound [SFX 2], synchronizing with his action.
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Shot 4｜7.0-8.0s】
+【Transition】None specified
+【Shot Size】medium close-up
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】Shallow depth of field. Background wooden shelves are softly blurred.
+【Frame Details】The man's upper body and face are in focus. The background wooden shelves are softly blurred.
+【In-shot Visual Entity States and Changes】[Subject A]: Expression shifts to a serious, focused look as he listens to the call. He speaks into the phone, his lips moving in perfect synchronization with his clear, male voice.
+【In-shot Audio Event States and Changes】The man speaks, asking [Voice 1]; [Music 1]: The slow, melancholic piano melody continues to play softly in the background.
+【Intra-shot Audiovisual Event Relations】
+【Source】【Synchronization】(speaks into phone) The young man [Subject A] speaks the words [Voice 1] [Voice 1], with lips moving in perfect synchronization.
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Global Audiovisual Event Sequence】
+【Main Event Flow】E1: [Shot 1] The scene opens with a close-up of hands holding a cloth as a melancholic piano melody begins. → E2: [Shot 2] The perspective shifts to a young man who chuckles softly while the piano melody continues. → E3: [Shot 3] The view widens to show the man holding a cloth and bringing a phone to his ear, accompanied by a sharp mechanical buzzing sound. → E4: [Shot 4] The camera focuses on the man's face as he listens seriously and speaks the question [Voice 1] into the phone.
+【Cross-shot】E1, E2, E3, E4, [Shot 1], [Shot 2], [Shot 3], [Shot 4]: The piano melody [Music 1] persists continuously across all events.

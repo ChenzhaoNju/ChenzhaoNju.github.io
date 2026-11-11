@@ -1,0 +1,90 @@
+【Global Visual】
+【Scene and Space】A training jet cockpit, aerial view of rugged brown mountain ranges, interior of a control tower, and an outdoor tarmac with a runway.
+【Visual Style】Realistic, cinematic military aviation sequence with dynamic aerial cinematography.
+【Global Lighting and Color】Bright natural sunlight casting distinct shadows in the cockpit; warm golden sunlight over mountains; soft diffused natural lighting in the control tower; overcast and even lighting on the tarmac.
+【Visual Atmosphere】Immersive aviation environment with authentic cockpit and control tower settings.
+
+【Global Audio】
+【overall_soundscape】Loud continuous roar of the jet engine and rushing wind in the cockpit; ambient jet engine sound persisting during flight; muffled lower-frequency roar as the aircraft approaches the landing zone; ambient sounds of the outdoor tarmac environment.
+【non_diegetic_music】N/A
+【global_auditory_atmosphere】Immersive aviation sound design.
+
+【Visual Entity Registry】
+[Subject A] Male pilot wearing a grey flight helmet, white oxygen mask, olive green flight suit, and black gloves.
+[Object A] Red, white, and yellow jet aircraft with the number 03 on the fuselage.
+[Subject B] Man in an olive green flight suit standing with his back to the camera in the control tower.
+[Subject C] Man wearing a camouflage-patterned shirt sitting at a desk in the control tower.
+[Subject D] Man in an olive green flight suit sitting at a desk in the control tower.
+[Subject E] Man in a blue flight suit observing the pilot on the tarmac.
+
+【Audio Identity Registry】
+[Voiceprint A] Male voice speaking over the cockpit radio.
+[Voiceprint B] Male voice responding to the command.
+[Voiceprint C] Male voice belonging to the man in the blue flight suit.
+
+【Audio Entity Registry】
+[SFX 1] Loud, continuous roar of the jet engine and rushing wind.
+[Voice 1] uses [Voiceprint A] | transcript: unavailable in source | Male voice speaking over the cockpit radio.
+[Voice 2] spoken speech | uses [Voiceprint A] | transcript: unavailable in source | Male voice completing a command.
+[Voice 3] spoken speech | uses [Voiceprint B] | transcript: “收到” | Second male voice responding.
+[SFX 2] Ambient sound of the jet engine persisting.
+[SFX 3] Muffled, lower-frequency roar of the jet engine as the aircraft approaches the landing zone.
+[Voice 4] uses [Voiceprint C] | transcript: “让航医检查一下吧” | Male voice belonging to the man in the blue flight suit speaking.
+[SFX 4] Ambient sounds of the outdoor tarmac environment.
+
+【Shot Sequence】
+【Shot 1｜0.0-1.0s】
+【Transition】static
+【Shot Size】medium close-up
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】Bright, natural sunlight casts distinct shadows across the terrain.
+【Frame Details】Inside the cockpit of a training jet. A male pilot, positioned centrally, wears a grey flight helmet and a white oxygen mask. Through the canopy, a vast, arid, mountainous desert landscape stretches beneath a partly cloudy sky.
+【In-shot Visual Entity States and Changes】[Subject A]: Male pilot positioned centrally wearing a grey flight helmet and white oxygen mask.
+【In-shot Audio Event States and Changes】Loud continuous roar of the jet engine and rushing wind [SFX 1] begins; male voice speaking over the cockpit radio [Voice 1] is heard.
+【Intra-shot Audiovisual Event Relations】
+【Source】Jet engine roar [SFX 1] originates from the scene soundfield.
+【Source】Male voice [Voice 1] is heard off-screen.
+
+【Shot 2｜1.0-3.0s】
+【Transition】shifts
+【Shot Size】wide
+【View Angle】high-angle
+【Camera Movement】tracks
+【Local Lighting and Visual Style】The terrain is bathed in warm, golden sunlight.
+【Frame Details】A red, white, and yellow jet aircraft flies over the rugged, brown mountain ranges. On-screen Chinese subtitles appear, displaying "快派人去找找那小子" followed by "收到".
+【In-shot Visual Entity States and Changes】[Object A]: Red, white, and yellow jet aircraft flying over rugged brown mountain ranges.
+【In-shot Audio Event States and Changes】Initial male voice completes command [Voice 2]; second male voice responds [Voice 3]; ambient jet engine sound persists [SFX 2].
+【Intra-shot Audiovisual Event Relations】
+【Source】Initial male voice [Voice 2] is heard off-screen.
+【Source】Second male voice [Voice 3] is heard off-screen.
+【Source】Jet engine sound [SFX 2] originates from the scene soundfield.
+
+【Shot 3｜3.0-7.0s】
+【Transition】moves
+【Shot Size】medium
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】The scene features soft, diffused natural lighting.
+【Frame Details】Interior of a control tower. Three men occupy the room. In the center, a man in an olive green flight suit stands with his back to the camera, gazing out a large window at the approaching jet. Two men, one wearing a camouflage-patterned shirt and the other in an olive green flight suit, sit at desks equipped with computer monitors displaying various interfaces. Outside the window, the jet flies low over a flat, desert-like landscape toward a runway.
+【In-shot Visual Entity States and Changes】[Subject B]: Man in olive green flight suit standing with back to camera, gazing out window.; [Subject C]: Man in camouflage-patterned shirt sitting at a desk.; [Subject D]: Man in olive green flight suit sitting at a desk.; [Object A]: Jet flying low over flat desert-like landscape toward a runway.
+【In-shot Audio Event States and Changes】Muffled, lower-frequency roar of the jet engine [SFX 3] is heard as the aircraft approaches.
+【Intra-shot Audiovisual Event Relations】
+【Source】Jet engine roar [SFX 3] originates from the scene soundfield.
+
+【Shot 4｜7.0-8.0s】
+【Transition】transitions
+【Shot Size】medium
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】The lighting is overcast and even.
+【Frame Details】On the tarmac. The pilot, wearing his olive green flight suit and black gloves, stands next to the jet, actively removing his grey flight helmet. To his right, a man in a blue flight suit observes him. The background features the jet's white, red, and yellow fuselage, prominently displaying the number 03. On-screen Chinese text displays "让航医检查一下吧".
+【In-shot Visual Entity States and Changes】[Subject A]: Pilot actively removing his grey flight helmet.; [Subject E]: Man in blue flight suit observing the pilot.; [Object A]: Jet fuselage displaying number 03.
+【In-shot Audio Event States and Changes】Male voice speaks [Voice 4]; ambient tarmac sounds [SFX 4] complete the landscape.
+【Intra-shot Audiovisual Event Relations】
+【Source】Man in blue flight suit [Subject E] speaks [Voice 4].
+【Source】Ambient tarmac sounds [SFX 4] originate from the scene soundfield.
+
+【Global Audiovisual Event Sequence】
+【Main Event Flow】E1: [Shot 1] Scene opens in the cockpit with a male pilot [Subject A] as the jet engine roars [SFX 1] and a voice speaks [Voice 1]. → E2: [Shot 2] Camera tracks the jet [Object A] over mountains; subtitles appear; a command is completed [Voice 2] and a response is given [Voice 3]. → E3: [Shot 3] View shifts to the control tower where three men [Subject B], [Subject C], [Subject D] observe the jet [Object A] approaching; the engine roar becomes muffled [SFX 3]. → E4: [Shot 4] Scene moves to the tarmac where the pilot [Subject A] removes his helmet while a man in blue [Subject E] observes and speaks [Voice 4].
+【Cross-shot】E1, E2, E3, [Shot 3]: The jet [Object A] and its engine sound [SFX 1], [SFX 2], [SFX 3] continue across shots [Shot 1], [Shot 2], and s3.

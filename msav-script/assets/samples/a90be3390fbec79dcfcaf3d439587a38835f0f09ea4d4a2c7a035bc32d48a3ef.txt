@@ -1,0 +1,86 @@
+【Global Visual】
+【Scene and Space】Coastal landscape with rocky cliffs, ocean, and sky transitioning to a forested hillside.
+【Visual Style】High-quality naturalistic cinematography with shallow depth of field in close-ups.
+【Global Lighting and Color】Soft natural lighting with cool muted tones in coastal scenes; strong contrast between sunlit and shadowed areas in the forest scene.
+【Visual Atmosphere】Serene, educational nature documentary atmosphere.
+
+【Global Audio】
+【overall_soundscape】Subtle low-frequency wind rumble and distinct sharp seabird calls and squawks.
+【non_diegetic_music】N/A
+【global_auditory_atmosphere】Calm, documentary-style tone.
+
+【Visual Entity Registry】
+[Subject A] Male voiceover speaker (unidentified visually).
+[Subject B] Seabird with grey plumage on head and back, white plumage on chest, and a distinctive yellow bill with black markings.
+[Object A] Rocky cliff face covered in green vegetation.
+[Object B] Tall green grass and reddish-brown rocky outcrops.
+[Object C] Calm, greyish-blue ocean.
+[Object D] Pale, cloudy sky.
+[Subject C] Numerous dark birds scattered across the sky and above the water.
+[Object E] Large, forested hillside covered in dense green foliage.
+[Object F] Rocky outcrop covered in green, grassy vegetation.
+
+【Audio Identity Registry】
+[Voiceprint A] Male voice with a calm, documentary-style tone.
+
+【Audio Entity Registry】
+[Voice 1] uses [Voiceprint A] | transcript segments: “marks another”；“lost day.”；“There are three million birds on the island” | Male voiceover speech.
+[SFX 1] nonverbal human vocalization | Distinct, sharp, and prominent calls and squawks of the seabirds.
+[Ambience 1] Subtle, low-frequency wind rumble.
+
+【Shot Sequence】
+【Shot 1｜0.0-1.0s】
+【Transition】opens
+【Shot Size】wide shot
+【View Angle】static
+【Camera Movement】static
+【Local Lighting and Visual Style】Soft, natural lighting casts a cool, slightly muted tone.
+【Frame Details】On the left, a rocky cliff face is covered in green vegetation. The foreground features tall green grass and reddish-brown rocky outcrops at the bottom of the frame. The midground displays a calm, greyish-blue ocean, while the background presents a pale, cloudy sky. Numerous dark birds are scattered across the sky and above the water.
+【In-shot Visual Entity States and Changes】[Object A], [Object B], [Object C], [Object D], [Subject C]: Rocky cliff face with green vegetation, tall green grass, reddish-brown rocky outcrops, calm greyish-blue ocean, pale cloudy sky, and numerous dark birds scattered across sky and water.
+【In-shot Audio Event States and Changes】[Voice 1], [Ambience 1]: Male voiceover begins speaking; subtle low-frequency wind rumble is present.
+【Intra-shot Audiovisual Event Relations】
+【Source】Off-screen male voice [Voice 1] is heard.
+【Source】Scene soundfield wind rumble [Ambience 1] is heard.
+
+【Shot 2｜1.0-2.7s】
+【Transition】shifts
+【Shot Size】wide shot
+【View Angle】low-angle
+【Camera Movement】static
+【Local Lighting and Visual Style】Mix of blue sky and soft, sunlit clouds.
+【Frame Details】A prominent dark bird flies across the center of the frame with visible motion blur. The background displays a mix of blue sky and soft, sunlit clouds, with the ocean visible at the bottom left.
+【In-shot Visual Entity States and Changes】[Subject C]: A prominent dark bird flies across the center of the frame with visible motion blur.
+【In-shot Audio Event States and Changes】[Voice 1], [Ambience 1]: Male voiceover concludes sentence; wind sound persists.
+【Intra-shot Audiovisual Event Relations】
+【Source】Off-screen male voice [Voice 1] is heard.
+【Source】Scene soundfield wind rumble [Ambience 1] is heard.
+
+【Shot 3｜2.7-5.0s】
+【Transition】changes
+【Shot Size】medium close-up
+【View Angle】eye-level
+【Camera Movement】static
+【Local Lighting and Visual Style】Slightly blurred background due to shallow depth of field, keeping the bird in sharp focus.
+【Frame Details】The bird, positioned on the right side of the frame, features grey plumage on its head and back, white plumage on its chest, and a distinctive yellow bill with black markings. It stands on a rocky outcrop covered in green, grassy vegetation.
+【In-shot Visual Entity States and Changes】[Subject B], [Object F]: Seabird with grey head/back, white chest, yellow bill with black markings stands on rocky outcrop with green grass; makes minor head movements turning slightly to its left.
+【In-shot Audio Event States and Changes】[SFX 1]: Distinct, sharp, and prominent calls and squawks of the seabirds are heard; male voiceover is silent.
+【Intra-shot Audiovisual Event Relations】
+【Source】Seabird [Subject B] produces calls and squawks [SFX 1].
+
+【Shot 4｜5.0-8.0s】
+【Transition】reveals
+【Shot Size】wide shot
+【View Angle】static
+【Camera Movement】static
+【Local Lighting and Visual Style】Natural lighting creates a strong contrast between sunlit and shadowed areas.
+【Frame Details】A large, forested hillside covered in dense green foliage. The sun illuminates the left side of the hill, casting the right side in deep shadow. Numerous small, dark birds are visible flying across the pale sky above the treeline.
+【In-shot Visual Entity States and Changes】[Object E], [Subject C]: Large forested hillside with dense green foliage, sun illuminating left side and casting right side in deep shadow; numerous small dark birds flying across pale sky above treeline.
+【In-shot Audio Event States and Changes】[Voice 1], [Ambience 1]: Male voiceover resumes speaking; continuous low-frequency wind rumble is present.
+【Intra-shot Audiovisual Event Relations】
+【Source】Off-screen male voice [Voice 1] is heard.
+【Source】Scene soundfield wind rumble [Ambience 1] is heard.
+
+【Global Audiovisual Event Sequence】
+【Main Event Flow】E1: [Shot 1] Video opens with a static wide shot of a coastal landscape; male voiceover begins speaking [Voice 1]. → E2: [Shot 2] Perspective shifts to a low-angle wide shot of a bird flying; male voiceover concludes sentence [Voice 1]. → E3: [Shot 3] View changes to a medium close-up of a seabird making head movements; seabird calls [SFX 1] are heard. → E4: [Shot 4] Scene reveals a forested hillside with birds flying; male voiceover resumes speaking [Voice 1].
+【Cross-shot】E1, E2, E4, [Shot 4]: Male voiceover [Voice 1] continues across shots [Shot 1], [Shot 2], and s4.
+【Persistent】E1, E2, E4, [Shot 4]: Wind rumble [Ambience 1] persists across shots [Shot 1], [Shot 2], and s4.

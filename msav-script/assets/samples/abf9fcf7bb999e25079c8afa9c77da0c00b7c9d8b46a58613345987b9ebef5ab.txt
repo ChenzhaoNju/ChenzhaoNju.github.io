@@ -1,0 +1,82 @@
+【Global Visual】
+【Scene and Space】Outdoor urban skatepark and cityscape under a bright blue sky with scattered fluffy white clouds.
+【Visual Style】High-contrast, vibrant, cinematic, energetic montage transitioning to a serene contemplative portrait.
+【Global Lighting and Color】Bright natural sunlight creating high contrast; colors include bright blue sky, white clouds, white t-shirt, brown shorts, black t-shirt, light grey jeans, dark socks, light blue hoodie, white shirt, light purple hoodie, camouflage pants, tan shoes, pink bike, black rail, black bike, olive green jacket, blue tie-dye shirt, reddish-brown hair.
+【Visual Atmosphere】Heroic, energetic, and serene.
+
+【Global Audio】
+【overall_soundscape】Dramatic, cinematic orchestral background music featuring sweeping string section, brass swells, and driving percussion.
+【non_diegetic_music】Dramatic, cinematic orchestral background music with sweeping strings, brass swells, and driving percussion.
+【global_auditory_atmosphere】Heroic and energetic tone established by the music.
+
+【Visual Entity Registry】
+[Subject A] BMX rider wearing a white t-shirt and brown shorts, suspended mid-air executing a maneuver.
+[Subject B] Second rider on a BMX bike visible in the lower right background.
+[Subject C] Different rider performing a grind on a black metal rail, dressed in a black t-shirt, light grey jeans, and dark socks, with a focused expression.
+[Object A] Black BMX bike.
+[Subject D] Person in a light blue hoodie observing.
+[Subject E] Person in a white shirt observing.
+[Subject F] Third person partially visible behind the observers.
+[Subject G] Third rider with dreadlocks, wearing a light purple hoodie, camouflage pants, and tan shoes, balancing on a pink BMX bike.
+[Object B] Pink BMX bike.
+[Subject H] Young woman with long reddish-brown hair, wearing an olive green bomber jacket over a blue tie-dye shirt, gazing off-screen.
+[Scene A] Concrete structure on the right.
+[Scene B] Sprawling cityscape under a bright blue sky.
+
+【Audio Identity Registry】
+
+【Audio Entity Registry】
+[Music 1] Dramatic, cinematic orchestral background music featuring a sweeping string section, brass swells, and driving percussion.
+
+【Shot Sequence】
+【Shot 1｜0.0-1.0s】
+【Transition】opens with
+【Shot Size】wide shot
+【View Angle】low-angle
+【Camera Movement】static
+【Local Lighting and Visual Style】Brightly lit by natural sunlight, high-contrast, vibrant atmosphere.
+【Frame Details】BMX rider suspended mid-air against a bright blue sky dotted with fluffy white clouds. A second rider on a BMX bike is visible in the lower right background.
+【In-shot Visual Entity States and Changes】[Subject A]: Suspended mid-air executing a mid-air maneuver with the bike.; [Subject B]: Visible in the lower right background.
+【In-shot Audio Event States and Changes】[Music 1]: Begins to play.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Shot 2｜1.0-3.0s】
+【Transition】perspective shifts to
+【Shot Size】shot
+【View Angle】low-angle
+【Camera Movement】subtle pan to follow the rider's movement
+【Local Lighting and Visual Style】Bright natural sunlight and blue sky remain consistent.
+【Frame Details】Rider performing a grind on a black metal rail. Three people observe in the lower left background: one in a light blue hoodie, one in a white shirt, and a third partially visible.
+【In-shot Visual Entity States and Changes】[Subject C]: Performing a grind on a black metal rail, balancing on the black BMX bike with a focused expression.; [Subject D]: Observing in the lower left background.; [Subject E]: Observing in the lower left background.; [Subject F]: Partially visible behind the other observers.
+【In-shot Audio Event States and Changes】[Music 1]: Continues to swell.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Shot 3｜3.0-5.0s】
+【Transition】view changes to
+【Shot Size】shot
+【View Angle】low-angle
+【Camera Movement】static
+【Local Lighting and Visual Style】Clear blue sky and concrete structure on the right.
+【Frame Details】Third rider balancing on a pink BMX bike with one foot on the pedal and the other on the frame.
+【In-shot Visual Entity States and Changes】[Subject G]: Sporting dreadlocks, wearing a light purple hoodie, camouflage pants, and tan shoes, balancing on a pink BMX bike with one foot on the pedal and the other on the frame.
+【In-shot Audio Event States and Changes】[Music 1]: Continues to drive the energetic atmosphere.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Shot 4｜5.0-8.0s】
+【Transition】transitions to
+【Shot Size】medium close-up
+【View Angle】eye level
+【Camera Movement】static
+【Local Lighting and Visual Style】Bright natural sunlight, serene contemplative moment.
+【Frame Details】Young woman positioned slightly left of center. Behind her, a sprawling cityscape stretches out under a bright blue sky with scattered clouds.
+【In-shot Visual Entity States and Changes】[Subject H]: Positioned slightly left of center. Hair blows gently in the wind. Gazing intently off-screen to the right with an expression of awe and contemplation.
+【In-shot Audio Event States and Changes】[Music 1]: Plays continuously through the end of the clip.
+【Intra-shot Audiovisual Event Relations】
+【Source】Background music [Music 1] accompanies the image as a non-diegetic track.
+
+【Global Audiovisual Event Sequence】
+【Main Event Flow】E1: [Shot 1] A BMX rider [Subject A] performs a mid-air maneuver while orchestral music [Music 1] begins. → E2: [Shot 2] A different rider [Subject C] grinds on a rail while observers [Subject D], [Subject E], [Subject F] watch and music [Music 1] swells. → E3: [Shot 3] A third rider [Subject G] balances on a pink bike while music [Music 1] drives the atmosphere. → E4: [Shot 4] A woman [Subject H] gazes off-screen at a cityscape while music [Music 1] plays continuously.
+【Cross-shot】E1, E2, E3, E4, [Shot 1], [Shot 2], [Shot 3], [Shot 4]: The orchestral music [Music 1] continues across all shots.
