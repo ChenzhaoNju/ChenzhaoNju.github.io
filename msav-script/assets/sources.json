@@ -1,0 +1,13 @@
+{
+  "note": "NASA Earth Observatory placeholder imagery. Display pairings and grayscale conversions are illustrative, not scientific data.",
+  "images": {
+    "urban.jpg": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/150000/150482/elizabethtown_oli2_2022281.jpg",
+    "terrain.jpg": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/147000/147580/pennsylvania_oli_2020314_lrg.jpg",
+    "coast.jpg": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/147000/147448/iss063e107777_lrg.jpg",
+    "fields.jpg": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/fighting-drought-in-texas-cotton-country/texasdrought_oli_20260909_th.jpg"
+  },
+  "fonts": {
+    "Inter": "https://fonts.google.com/specimen/Inter",
+    "Outfit": "https://fonts.google.com/specimen/Outfit"
+  }
+}
